@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Revival Atlas",
+  "description": "Interactive quantum-dynamical explorer for the T=12 to T=16 unified transition from orthogonal Hilbert sectors through tensor embedding and Berry pole holonomy to the nested (6, 100, 60) lattice fixed point.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
